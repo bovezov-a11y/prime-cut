@@ -198,7 +198,7 @@ dl{margin:20px 0;max-width:300px}dl div{display:flex;justify-content:space-betwe
 .band .paint{top:var(--bt);height:var(--bh);inset:var(--bt) 0 auto}.band .shade,.band .hall::before{display:none}.band .say{top:calc(var(--bt) + var(--bh) + 24px);bottom:auto;margin:0}
 .band .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}@media(max-height:700px){.band .say p{font-size:16px;line-height:1.45}.band .say h2{font-size:38px}.band .say h2+p,.band .say dl+p{margin-top:12px}.band .facts{margin-top:14px}}
 @media(max-width:350px){.top{padding-inline:12px}.logo img{width:44px}.nav{gap:4px}.nav a{font-size:13px}.top .book{padding:0 8px;font-size:13px}.lang button{font-size:13px}.band .facts{font-size:.86em}}
-/* the photographs of the slices grow into place while the 3D pieces draw back behind them */
-.live .cutimg{scale:calc(1.1 - .1*var(--s,0))}
+/* the slices are the 3D model itself; the pictures only stand in where there is no 3D */
+.live .cutimg{opacity:0}
 @media(max-width:760px) and (min-height:760px) and (max-aspect-ratio:1/1){.degrees{inset-block-end:66px}}
 @media(max-width:760px) and (max-height:640px) and (max-aspect-ratio:1/1){.degrees{inset:78px var(--g) 8px;gap:4px}.lv{grid-template-columns:28% 1fr;gap:12px}.lv h3{font-size:18px}.lv p{font-size:12px;line-height:1.25;margin-top:1px}}
