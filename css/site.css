@@ -40,7 +40,7 @@ h1 span{display:block}h1 span+span{margin-left:.92em;margin-top:.02em}
 .addr button:hover{background-size:34% 1px}
 .note{position:absolute;right:var(--g);bottom:clamp(30px,5vh,58px);font-size:14px;color:var(--dim)}
 
-.steak{height:380vh}.amber{height:220vh}.relief{height:150vh}.rosie{height:165vh}
+.steak{height:380vh}.amber{height:175vh}.relief{height:150vh}.rosie{height:165vh}
 .scene canvas,.still{position:absolute;inset:0;width:100%;height:100%}
 .scene canvas{opacity:0;transition:opacity 1.2s var(--e);touch-action:pan-y;cursor:grab;outline-offset:-6px}.scene canvas:active{cursor:grabbing}
 .live canvas{opacity:1}.live .still{opacity:0}
