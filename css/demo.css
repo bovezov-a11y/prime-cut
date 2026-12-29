@@ -30,3 +30,4 @@
 .op-s{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin:18px 0 12px}.op-k{min-height:48px;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:7px;font-size:16px}.op .op-n{font-size:15px;min-height:3em}.op .op-n.er{color:#f0a58c}
 @media(max-width:480px){.op{padding:24px 20px}.op h2{font-size:31px}}
 @media(min-width:1025px){.amber .hint,.oys .hint{right:calc(var(--g) + 170px)}}
+@media(max-width:760px){.copy.lit{margin-bottom:calc(var(--bar,0px) + 50px)!important}}
